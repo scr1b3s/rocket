@@ -1,0 +1,72 @@
+[
+    {
+        "id": "c47ac8ea-aeca-448f-857e-dcc673e26bd3",
+        "name": "Olívia das Neves",
+        "cellphone": "+55 37 9 7340 5223",
+        "email": "vitor-gabrieloliveira@ig.com.br",
+        "favorite": true
+    },
+    {
+        "id": "8d9d0f9e-a4e4-4d7d-a889-1a3e2d48754a",
+        "name": "Henrique Monteiro",
+        "cellphone": "+55 29 99946-8195",
+        "email": "domcamargo@uol.com.br",
+        "favorite": true
+    },
+    {
+        "id": "b3536552-0646-4db7-8474-171968cc427b",
+        "name": "Emanuella Campos",
+        "cellphone": "+55 01 9 7252-4092",
+        "email": "igorsa@gmail.com",
+        "favorite": false
+    },
+    {
+        "id": "b08c05dc-7feb-426a-901b-485c87dfe72d",
+        "name": "Rafaela Novaes",
+        "cellphone": "+55 39 91870-6545",
+        "email": "gustavocamara@ig.com.br",
+        "favorite": true
+    },
+    {
+        "id": "225d5f6b-8013-4df7-b9ce-5f9d3f216480",
+        "name": "Francisco Teixeira",
+        "cellphone": "+55 (060) 92939 2818",
+        "email": "siqueiralarissa@hotmail.com",
+        "favorite": true
+    },
+    {
+        "id": "563ff9ef-d81b-4257-9b65-ce73cff61262",
+        "name": "Enrico Oliveira",
+        "cellphone": "+55 (95) 9 6299-9024",
+        "email": "olopes@uol.com.br",
+        "favorite": false
+    },
+    {
+        "id": "9662edef-48bf-4f5f-a4c1-4dc249dc6696",
+        "name": "Arthur Brito",
+        "cellphone": "+55 44 9 4956-6188",
+        "email": "julia54@ig.com.br",
+        "favorite": false
+    },
+    {
+        "id": "f1bcc6fc-2605-4a9d-8a0d-ec44ab443670",
+        "name": "Enzo Gabriel Barbosa",
+        "cellphone": "+55 86 9 7579 7238",
+        "email": "santosbrenda@hotmail.com",
+        "favorite": false
+    },
+    {
+        "id": "66f232f5-6d57-47bc-b223-d12739a0df8c",
+        "name": "Mariana Peixoto",
+        "cellphone": "+55 (94) 9 5418 6317",
+        "email": "maria-lizsales@uol.com.br",
+        "favorite": true
+    },
+    {
+        "id": "16bb5b79-badc-45d6-bb9e-9bfee6163373",
+        "name": "Lara Almeida",
+        "cellphone": "+55 (74) 97089-1052",
+        "email": "fda-rocha@gmail.com",
+        "favorite": false
+    }
+]
